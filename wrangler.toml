@@ -5,5 +5,5 @@ compatibility_date = "2026-01-01"
 
 # KV 命名空间（已创建：a-stock-api-cache）
 kv_namespaces = [
-  { binding = "CACHE", id = "77fd8e2bda9a4fc5bb032c69e88973bc" }
+  { binding = "CACHE", id = "3d06d5522c1a4a46afe09f01a9c96fbc" }
 ]
